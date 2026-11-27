@@ -1,0 +1,25 @@
+/* Seasonal feature; the rest of the Together@home homepage stays unchanged. */
+.hero-reel-link{display:block;width:fit-content;margin:18px auto 0;color:#fff;text-underline-offset:5px;font-size:1rem}
+.christmas-reel-section{background:linear-gradient(135deg,#edf4f2 0%,#faf9f3 70%);scroll-margin-top:100px}
+.christmas-reel-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,360px);align-items:center;gap:clamp(32px,7vw,100px)}
+.christmas-reel-copy{max-width:610px}
+.christmas-reel-kicker{color:#8c2837;font-size:.875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.christmas-reel-copy h2{font:500 clamp(2.1rem,4.5vw,3.5rem)/1.15 'Playfair Display',serif;margin:16px 0 22px;text-wrap:balance}
+.christmas-reel-copy p{font-size:1.0625rem;color:#515b45}
+.christmas-reel-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:28px 0 22px}
+.christmas-reel-actions .btn{font-size:1rem}
+.christmas-reel-facebook{font-size:.9375rem;text-underline-offset:4px}
+.christmas-reel-platforms{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:.9375rem;font-weight:600}
+.christmas-reel-platforms a{text-underline-offset:4px}
+.christmas-reel-figure{margin:0;text-align:center}
+.christmas-reel-player{position:relative;width:100%;aspect-ratio:9/16;border-radius:24px;border:6px solid #fff;background:#15251f;overflow:hidden;box-shadow:0 20px 60px #24372b24}
+.christmas-reel-player video{display:block;width:100%;height:100%;object-fit:contain}
+.christmas-reel-sound{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:16px auto 0;padding:11px 18px;border:1px solid var(--olive);border-radius:30px;background:#fff;color:var(--olive);font:600 .9375rem/1.4 'DM Sans',sans-serif;cursor:pointer}
+.christmas-reel-sound[hidden]{display:none}
+.christmas-reel-sound svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;flex:none}
+.christmas-reel-sound[aria-pressed="false"] .reel-sound-enabled,.christmas-reel-sound[aria-pressed="true"] .reel-sound-muted{display:none}
+.christmas-reel-credits{font-size:.875rem;line-height:1.6;color:#515b45;margin-top:14px}
+.christmas-reel-credits a{text-underline-offset:3px}
+.christmas-reel-section a:focus-visible,.christmas-reel-sound:focus-visible,.hero-reel-link:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+@media(max-width:750px){.christmas-reel-layout{grid-template-columns:1fr;gap:32px}.christmas-reel-copy{max-width:100%}.christmas-reel-copy h2{font-size:2.2rem}.christmas-reel-figure{width:min(100%,360px);justify-self:center}.christmas-reel-section{padding-top:48px;padding-bottom:48px}.christmas-reel-actions{align-items:flex-start;flex-direction:column}.christmas-reel-player{border-radius:20px}}
+@media(prefers-reduced-motion:reduce){.hero-reel-link{scroll-behavior:auto}}
