@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://together-home.gr/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://together-home.gr/trikala-mylos-xotikon/</loc>
@@ -48,16 +48,30 @@
   </url>
   <url>
     <loc>https://together-home.gr/elati-pertouli/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="el" href="https://together-home.gr/elati-pertouli/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://together-home.gr/en/elati-pertouli/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://together-home.gr/elati-pertouli/" />
   </url>
   <url>
     <loc>https://together-home.gr/en/elati-pertouli/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="el" href="https://together-home.gr/elati-pertouli/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://together-home.gr/en/elati-pertouli/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://together-home.gr/elati-pertouli/" />
+  </url>
+  <url>
+    <loc>https://together-home.gr/karditsa/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://together-home.gr/karditsa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://together-home.gr/en/karditsa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://together-home.gr/karditsa/" />
+  </url>
+  <url>
+    <loc>https://together-home.gr/en/karditsa/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="el" href="https://together-home.gr/karditsa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://together-home.gr/en/karditsa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://together-home.gr/karditsa/" />
   </url>
 </urlset>
